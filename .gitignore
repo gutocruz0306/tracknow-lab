@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# Lambda zips
+*.zip
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
